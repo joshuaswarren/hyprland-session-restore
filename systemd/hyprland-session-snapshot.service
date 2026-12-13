@@ -1,0 +1,7 @@
+[Unit]
+Description=Snapshot all Hyprland clients to session-snapshot.json
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/lib/hyprland-session-restore/bin/hyprland-session-snapshot
+TimeoutStartSec=60

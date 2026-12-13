@@ -1,0 +1,10 @@
+[Unit]
+Description=Reopen the windows that were open before the last reboot
+After=graphical-session.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/lib/hyprland-session-restore/bin/hyprland-session-restore
+
+[Install]
+WantedBy=graphical-session.target

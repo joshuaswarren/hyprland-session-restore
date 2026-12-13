@@ -1,0 +1,18 @@
+{
+  "remote_hosts": {
+    "work-build": "work-build",
+    "lab-node": "lab-node",
+    "fileserver": "fileserver"
+  },
+  "remote_cmd": "{terminal} -e ssh {target}",
+  "local_cmd": "{terminal} --working-directory={cwd} -e $SHELL",
+  "terminal_launch": "ghostty",
+  "terminal_classes": ["ghostty", "kitty", "alacritty", "foot", "wezterm"],
+  "gui_launchers": {
+    "firefox": "firefox",
+    "chromium": "chromium",
+    "obsidian": "obsidian",
+    "slack": "slack",
+    "spotify": "spotify"
+  }
+}
